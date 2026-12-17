@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Yuri Gabriel
+# 🧑‍💻 Yuri Gabriel
 
 **`Desenvolvedora FullStack`**
 
@@ -8,10 +8,7 @@ Ola Sou Yuri Gabriel Tenho 13 anos e Sou Desenvolvedor FullStack.
     </a>
     <a 
     </a> 
-    <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
+    <a
             src="https://custom-icon-badges.demolab.com/github/stars/Larissakich?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
         />
     </a>
